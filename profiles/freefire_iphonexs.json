@@ -1,0 +1,57 @@
+{
+  "profileName": "Free Fire - iPhone XS (Uncalibrated Default)",
+  "vkToggleMouseLock": 112,
+  "vkToggleEditMode": 113,
+  "wasd": {
+    "enabled": true,
+    "centerX": 0.16,
+    "centerY": 0.72,
+    "radiusX": 0.065,
+    "radiusY": 0.115,
+    "vkUp": 87,
+    "vkDown": 83,
+    "vkLeft": 65,
+    "vkRight": 68
+  },
+  "mouseLook": {
+    "enabled": true,
+    "anchorX": 0.68,
+    "anchorY": 0.48,
+    "maxRadius": 0.24,
+    "sensX": 0.00135,
+    "sensY": 0.0011,
+    "linearizeFreeFireAccel": false,
+    "safeRunwayMinX": 0.55,
+    "safeRunwayMaxX": 0.80,
+    "touchSlopPrestepPt": 0.0
+  },
+  "fireDrag": {
+    "enabled": true,
+    "x": 0.87,
+    "y": 0.72,
+    "vkFire": 1,
+    "dragSensX": 0.00135,
+    "dragSensY": 0.0011,
+    "autoDragUpPerSec": 0.0,
+    "minY": 0.1,
+    "maxY": 0.95,
+    "keepLookActiveOnFire": false,
+    "hybridFireDrag": false,
+    "syncDragSensWithLook": true,
+    "dragSensYScale": 1.0
+  },
+  "tapButtons": [
+    { "name": "Scope", "vk": 2, "x": 0.9, "y": 0.48 },
+    { "name": "Jump", "vk": 32, "x": 0.93, "y": 0.62 },
+    { "name": "Crouch", "vk": 67, "x": 0.92, "y": 0.85 },
+    { "name": "Prone", "vk": 90, "x": 0.83, "y": 0.89 },
+    { "name": "Reload", "vk": 82, "x": 0.77, "y": 0.14 },
+    { "name": "Weapon1", "vk": 49, "x": 0.79, "y": 0.1 },
+    { "name": "Weapon2", "vk": 50, "x": 0.87, "y": 0.1 },
+    { "name": "GlooWall", "vk": 71, "x": 0.18, "y": 0.86 },
+    { "name": "Medkit", "vk": 72, "x": 0.11, "y": 0.86 },
+    { "name": "Interact", "vk": 70, "x": 0.66, "y": 0.57 },
+    { "name": "Backpack", "vk": 9, "x": 0.07, "y": 0.56 },
+    { "name": "Sprint", "vk": 16, "x": 0.16, "y": 0.47 }
+  ]
+}
